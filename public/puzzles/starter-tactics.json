@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "id": "starter-tactics",
+  "title": "Starter Tactics",
+  "author": "Chess Lab (Public Domain)",
+  "description": "Classic public-domain multi-move tactical puzzles covering checkmate patterns and core tactical motifs.",
+  "chapters": [
+    "Chapter 1: Mate in 2",
+    "Chapter 2: Tactical Motifs"
+  ],
+  "puzzles": [
+    {
+      "id": "starter-p1",
+      "number": 1,
+      "chapter": "Chapter 1: Mate in 2",
+      "difficulty": "easy",
+      "fen": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+      "prompt": "White to move — find the forced mate in 2 (Morphy's Opera Game).",
+      "moves": [
+        {
+          "san": "Qb8+",
+          "uci": "b3b8"
+        },
+        {
+          "san": "Nxb8",
+          "uci": "d7b8"
+        },
+        {
+          "san": "Rd8#",
+          "uci": "d1d8"
+        }
+      ],
+      "explanation": "Sacrifice the queen on b8 to deflect the knight from d7, clearing the d-file for Rd8#.",
+      "themes": [
+        "mate-in-2",
+        "deflection",
+        "back-rank",
+        "queen-sacrifice"
+      ]
+    },
+    {
+      "id": "starter-p2",
+      "number": 2,
+      "chapter": "Chapter 1: Mate in 2",
+      "difficulty": "medium",
+      "fen": "rn1qkbnr/ppp2p1p/3p2p1/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 6",
+      "prompt": "White to move — deliver Légal's Mate in 2.",
+      "moves": [
+        {
+          "san": "Bxf7+",
+          "uci": "c4f7"
+        },
+        {
+          "san": "Ke7",
+          "uci": "e8e7"
+        },
+        {
+          "san": "Nd5#",
+          "uci": "c3d5"
+        }
+      ],
+      "explanation": "After Bxf7+ forces the king to e7, the knights and bishop weave a clean mating net with Nd5#.",
+      "themes": [
+        "mate-in-2",
+        "legals-mate",
+        "minor-pieces"
+      ]
+    },
+    {
+      "id": "starter-p3",
+      "number": 3,
+      "chapter": "Chapter 1: Mate in 2",
+      "difficulty": "medium",
+      "fen": "5r1k/pp4pp/8/6N1/2Q5/1B6/PP3PPP/6K1 w - - 0 1",
+      "prompt": "White to move — force a smothered mate in 2.",
+      "moves": [
+        {
+          "san": "Qg8+",
+          "uci": "c4g8"
+        },
+        {
+          "san": "Rxg8",
+          "uci": "f8g8"
+        },
+        {
+          "san": "Nf7#",
+          "uci": "g5f7"
+        }
+      ],
+      "explanation": "Qg8+ forces Rxg8 because the bishop on b3 guards g8, leaving Black's king boxed in for Nf7#.",
+      "themes": [
+        "mate-in-2",
+        "smothered-mate",
+        "queen-sacrifice"
+      ]
+    },
+    {
+      "id": "starter-p4",
+      "number": 4,
+      "chapter": "Chapter 1: Mate in 2",
+      "difficulty": "easy",
+      "fen": "5r1k/4p1pp/8/5PPQ/2B5/4R3/8/6K1 w - - 0 1",
+      "prompt": "White to move — finish with Greco's Mate in 2.",
+      "moves": [
+        {
+          "san": "Qxh7+",
+          "uci": "h5h7"
+        },
+        {
+          "san": "Kxh7",
+          "uci": "h8h7"
+        },
+        {
+          "san": "Rh3#",
+          "uci": "e3h3"
+        }
+      ],
+      "explanation": "Qxh7+ drags the king onto the open h-file; Rh3# is mate because the bishop and pawns seal every escape square.",
+      "themes": [
+        "mate-in-2",
+        "grecos-mate",
+        "attraction",
+        "queen-sacrifice"
+      ]
+    },
+    {
+      "id": "starter-p5",
+      "number": 5,
+      "chapter": "Chapter 1: Mate in 2",
+      "difficulty": "easy",
+      "fen": "4r1k1/pp2qppp/8/8/8/2Q5/PP3PPP/4R1K1 b - - 0 1",
+      "prompt": "Black to move — deliver a back-rank mate in 2.",
+      "moves": [
+        {
+          "san": "Qxe1+",
+          "uci": "e7e1"
+        },
+        {
+          "san": "Qxe1",
+          "uci": "c3e1"
+        },
+        {
+          "san": "Rxe1#",
+          "uci": "e8e1"
+        }
+      ],
+      "explanation": "Trade the queen for the e1 defender first; White must recapture on e1, allowing Rxe1#.",
+      "themes": [
+        "mate-in-2",
+        "back-rank",
+        "deflection",
+        "queen-sacrifice"
+      ]
+    },
+    {
+      "id": "starter-p6",
+      "number": 6,
+      "chapter": "Chapter 2: Tactical Motifs",
+      "difficulty": "medium",
+      "fen": "3rkb2/pppppppp/2q5/8/2B1P3/5N2/PPPP1PPP/R1BQ2K1 w - - 0 1",
+      "prompt": "White to move — win Black's queen using decoy and a royal fork.",
+      "moves": [
+        {
+          "san": "Bxf7+",
+          "uci": "c4f7"
+        },
+        {
+          "san": "Kxf7",
+          "uci": "e8f7"
+        },
+        {
+          "san": "Ne5+",
+          "uci": "f3e5"
+        }
+      ],
+      "explanation": "Bxf7+ lures the king onto f7, walking straight into the Ne5+ royal fork against the queen on c6.",
+      "themes": [
+        "decoy",
+        "knight-fork",
+        "royal-fork"
+      ]
+    },
+    {
+      "id": "starter-p7",
+      "number": 7,
+      "chapter": "Chapter 2: Tactical Motifs",
+      "difficulty": "medium",
+      "fen": "3r2k1/pp3ppp/8/q5B1/8/8/PP3PPP/2QR2K1 b - - 0 1",
+      "prompt": "Black to move — exploit White's overloaded queen.",
+      "moves": [
+        {
+          "san": "Rxd1+",
+          "uci": "d8d1"
+        },
+        {
+          "san": "Qxd1",
+          "uci": "c1d1"
+        },
+        {
+          "san": "Qxg5",
+          "uci": "a5g5"
+        }
+      ],
+      "explanation": "White's queen on c1 cannot guard both d1 and g5; Rxd1+ drags it off the c1-g5 diagonal, leaving the bishop hanging.",
+      "themes": [
+        "overloading",
+        "deflection",
+        "back-rank"
+      ]
+    },
+    {
+      "id": "starter-p8",
+      "number": 8,
+      "chapter": "Chapter 2: Tactical Motifs",
+      "difficulty": "hard",
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 5 4",
+      "prompt": "Black to move — execute the classic Center Fork Trick.",
+      "moves": [
+        {
+          "san": "Nxe4",
+          "uci": "f6e4"
+        },
+        {
+          "san": "Nxe4",
+          "uci": "c3e4"
+        },
+        {
+          "san": "d5",
+          "uci": "d7d5"
+        }
+      ],
+      "explanation": "Nxe4 sacrifices a knight temporarily so d5 can fork the bishop on c4 and knight on e4, seizing central space.",
+      "themes": [
+        "fork",
+        "center-fork-trick",
+        "tactical-motif"
+      ]
+    },
+    {
+      "id": "starter-p9",
+      "number": 9,
+      "chapter": "Chapter 2: Tactical Motifs",
+      "difficulty": "easy",
+      "fen": "r3r1k1/pp3ppp/8/8/3q4/3B4/PP3PPP/3Q1RK1 w - - 0 1",
+      "prompt": "White to move — win the queen with a discovered attack.",
+      "moves": [
+        {
+          "san": "Bxh7+",
+          "uci": "d3h7"
+        },
+        {
+          "san": "Kxh7",
+          "uci": "g8h7"
+        },
+        {
+          "san": "Qxd4",
+          "uci": "d1d4"
+        }
+      ],
+      "explanation": "Moving the bishop from d3 with Bxh7+ delivers check while uncovering White's queen to capture the undefended queen on d4.",
+      "themes": [
+        "discovered-attack",
+        "discovered-check"
+      ]
+    }
+  ]
+}

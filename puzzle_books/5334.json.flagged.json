@@ -1,0 +1,44 @@
+[
+  {
+    "num": 3518,
+    "fen": "8/8/2pp1K2/2Nkp3/2p1N3/2P5/8/8 w - - 0 1",
+    "rawSol": "1.Nd5+",
+    "sans": [
+      "Nd5+"
+    ],
+    "reason": "illegal move Nd5+ at ply 1"
+  },
+  {
+    "num": 4694,
+    "fen": "r1bn4/ppp1qp1k/3p1p1p/2b1pP1Q/2B1P2B/2PP4/PP4rP/R3K1NR w - - 0 1",
+    "rawSol": "1.e4 e5 2.Nc3 Nf6 3.Bc4 Bc5 4.d3 d6 5.f4 Nc6 6.f5 O-O 7.Bg5 h6 8.Bh4 Nd4 9.Nd5 Kh7 10.NXf6+ gXf6 11.c3 Nc6 12.Qh5 Qe7 13.Rf1 Nd8 14.Rf3 Rg8 15.Rh3 RXg2 (Diagram) 16.QXh6+! Kg8 ( 16...KXh6 17.BXf6m ) 17.Qh8+! KXh8 18.BXf6+ Kg8 19.Rh8m 1–0 ➔ Mieses – Love (St. Louis - 1908.05.??)",
+    "sans": [
+      "Qxh6+",
+      "Kg8",
+      "Qh8+",
+      "Kxh8",
+      "Bxf6+",
+      "Kg8",
+      "Rh8#"
+    ],
+    "reason": "illegal move Rh8# at ply 7"
+  },
+  {
+    "num": 5333,
+    "fen": "3r1r1k/pp4b1/2p5/4p3/2P1Ppbq/1QN2P2/PP4P1/3RRNK1 b - - 0 1",
+    "rawSol": "1...BXf3 2.gXf3 Rg8 3.Nh2 Bf8+ Bc5 5.Re2 Rd7 6.Na4 Bf2 0–1",
+    "sans": [
+      "Bxf3",
+      "gxf3",
+      "Rg8",
+      "Nh2",
+      "Bf8+",
+      "Bc5",
+      "Re2",
+      "Rd7",
+      "Na4",
+      "Bf2"
+    ],
+    "reason": "illegal move Bc5 at ply 6"
+  }
+]
